@@ -69,10 +69,10 @@ class InterpretadorChiefGo:
     def formatar_saida(self, nome):
         valor, unidade = self.ingredientes[nome]
         if unidade == "u":
-            return f"{int(valor) if valor == int(valor) else valor}"
+            return f"{int(valor) if valor.is_integer() else valor}"
         fator = UNIDADES[unidade]
         v_original = valor / fator
-        v_original = int(v_original) if v_original == int(v_original) else v_original
+        v_original = int(v_original) if v_original.is_integer() else v_original
         return f"{v_original}{unidade}"
 
     def executar(self):
@@ -88,6 +88,8 @@ class InterpretadorChiefGo:
                     id_tok = self.consumir("ID")
                     if id_tok.value not in self.ingredientes:
                         self.ingredientes[id_tok.value] = (0.0, "u")
+                    else:
+                        print(f"⚠️ [ChiefGo Aviso Semântico] Linha {id_tok.line}: Ingrediente '{id_tok.value}' já foi declarado.")
                     self.consumir("NOVA_LINHA")
 
                 elif token.type == "ID":
@@ -123,13 +125,14 @@ class InterpretadorChiefGo:
                         print(f"⚠️ [ChiefGo Aviso Semântico] Linha {srcB_tok.line}: Unidades diferentes ({uA} + {uB}).")
 
                     unidade_final = uA if uA != "u" else uB
-                    self.ingredientes[dest_tok.value] = (valA + valB, unity_final) if 'unity_final' in locals() else (valA + valB, unidade_final)
+                    self.ingredientes[dest_tok.value] = (valA + valB, unidade_final)
                     print(f"🥣 ChiefGo - Misturado! {dest_tok.value} = {self.formatar_saida(dest_tok.value)}")
                     self.consumir("NOVA_LINHA")
                 else:
-                    raise SyntaxError(f"Comando inválido '{token.value}'")
+                    raise SyntaxError(f"⚠️ [ChiefGo Erro Sintático] Linha {token.line}: Comando inválido '{token.value}'")
         except (SyntaxError, NameError) as erro:
             print(erro)
+            sys.exit(1)
 
 if __name__ == "__main__":
     if len(sys.argv) > 1:

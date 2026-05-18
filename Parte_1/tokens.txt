@@ -7,5 +7,5 @@ Tabela de Tokens - ChiefGo
 | SERVIR       | servir         | Palavra-chave para exibição/saída de dados |
 | MISTURAR     | misturar       | Palavra-chave para operação de soma |
 | NUM          | [0-9]+(unidades)| Números decimais seguidos opcionalmente por g, kg, ml, L |
-| ID           | [a-zA-Z0-9_]+  | Nome dos ingredientes (Identificadores) |
+| ID           | [a-zA-Z][a-zA-Z0-9_]* | Nome dos ingredientes (Identificadores) |
 | NOVA_LINHA   | \n             | Delimitador de fim de instrução |
