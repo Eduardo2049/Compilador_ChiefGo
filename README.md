@@ -1,4 +1,4 @@
-﻿# ChiefGo - Interpretador Gastronomico Incremental
+﻿# ChiefGo - Interpretador Gastronomico Incremental 👩‍🍳
 
 Repositorio desenvolvido para a disciplina de Algoritmos e Estruturas de Dados (AED). O **ChiefGo** e uma mini linguagem tematica inspirada em gastronomia, com analisador lexico, base sintatica e interpretador funcional.
 
