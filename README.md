@@ -27,7 +27,7 @@ Unidades aceitas: `g`, `kg`, `ml`, `L` (com conversao interna para base). `kg` e
 
 > **Regra de identificadores:** IDs devem comecar com uma letra (`a-z`, `A-Z`) e podem conter letras, digitos e `_`.
 
-## Como Executar (Parte_3) 
+## Como Executar
 
 No terminal, a partir da raiz do projeto:
 
