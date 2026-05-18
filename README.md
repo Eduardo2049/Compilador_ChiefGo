@@ -18,12 +18,14 @@ Repositorio desenvolvido para a disciplina de Algoritmos e Estruturas de Dados (
 
 Comandos principais:
 
-- `ingrediente <id>`: declara um ingrediente.
-- `<id> receber <numero><unidade>`: atribui valor ao ingrediente.
+- `ingrediente <id>`: declara um ingrediente (valor inicial `0`).
+- `<id> receber <numero>[<unidade>]`: atribui valor ao ingrediente. A unidade e opcional; sem unidade o valor e tratado como adimensional.
 - `misturar <destino> <origem1> <origem2>`: soma dois ingredientes em um destino.
 - `servir <id>`: exibe o valor final do ingrediente.
 
-Unidades aceitas: `g`, `kg`, `ml`, `L` (com conversao interna para base).
+Unidades aceitas: `g`, `kg`, `ml`, `L` (com conversao interna para base). `kg` e `L` sao convertidos para `g` e `ml` respectivamente (fator 1000).
+
+> **Regra de identificadores:** IDs devem comecar com uma letra (`a-z`, `A-Z`) e podem conter letras, digitos e `_`.
 
 ## Como Executar (Parte_3)
 
@@ -45,3 +47,5 @@ Saida esperada para o exemplo:
 - Linhas vazias e comentarios iniciados com `#` sao ignorados pelo analisador lexico.
 - O interpretador informa erros lexicos, sintaticos e semanticos (ex.: uso de ingrediente nao declarado).
 - Ha um aviso semantico quando ocorre mistura entre unidades diferentes.
+- Ha um aviso semantico quando um ingrediente e declarado mais de uma vez (redeclaracao nao sobrescreve o valor existente).
+- Em caso de erro lexico, sintatico ou semantico fatal, o programa termina com codigo de saida `1`.
