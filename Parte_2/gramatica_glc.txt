@@ -1,0 +1,10 @@
+Gramática Livre de Contexto (GLC) - ChiefGo
+
+<programa>   ::= <lista_comandos>
+<lista_com>  ::= <comando> | <comando> NOVA_LINHA <lista_comandos>
+<comando>    ::= <declaracao> | <atribuicao> | <impressao> | <mistura>
+
+<declaracao> ::= INGREDIENTE ID
+<atribuicao> ::= ID RECEBER NUM
+<impressao>  ::= SERVIR ID
+<mistura>    ::= MISTURAR ID ID ID
