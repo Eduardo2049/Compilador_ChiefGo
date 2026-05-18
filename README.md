@@ -1,14 +1,47 @@
-# 🍳 ChiefGo — Interpretador Gastronômico Incremental
+﻿# ChiefGo - Interpretador Gastronomico Incremental
 
-Repositório desenvolvido para a disciplina de Algoritmos e Estruturas de Dados (AED). O **ChiefGo** é um mini-interpretador temático focado na modelagem culinária.
+Repositorio desenvolvido para a disciplina de Algoritmos e Estruturas de Dados (AED). O **ChiefGo** e uma mini linguagem tematica inspirada em gastronomia, com analisador lexico, base sintatica e interpretador funcional.
 
-## 🧭 Organização do Projeto
-* **`Parte1_Definicao_e_Lexico/`**: Contém a especificação inicial e dicionário de Tokens mapeados por expressões regulares.
-* **`Parte2_Sintatico_e_Gramatica/`**: Contem as regras sintáticas em formato BNF/GLC e códigos de exemplo que validam fluxos corretos e de erro.
-* **`Parte3_Compilador_Completo/`**: Contém o interpretador funcional construído em Python (`chiefgo.py`) capaz de carregar e processar arquivos `.go`.
+## Organizacao do Projeto
 
-## 🚀 Como Executar (Parte 3)
-Acesse a pasta correspondente e execute o compilador apontando para um arquivo de receita:
+- **`Parte_1/`**
+  - `documentacao.md`: especificacao inicial da linguagem ChiefGo.
+  - `tokens.txt`: tabela de tokens (palavras-chave, identificadores e numeros com unidades).
+- **`Parte_2/`**
+  - `gramatica_glc.txt`: gramatica livre de contexto da linguagem.
+  - `exemplos_codigo/`: exemplos de entrada para casos de sucesso e erro.
+- **`Parte_3/`**
+  - `chiefgo.py`: interpretador completo (analise lexica + sintatica + semantica basica).
+  - `receita.go`: exemplo de programa ChiefGo para execucao.
+
+## Sintaxe Basica da Linguagem
+
+Comandos principais:
+
+- `ingrediente <id>`: declara um ingrediente.
+- `<id> receber <numero><unidade>`: atribui valor ao ingrediente.
+- `misturar <destino> <origem1> <origem2>`: soma dois ingredientes em um destino.
+- `servir <id>`: exibe o valor final do ingrediente.
+
+Unidades aceitas: `g`, `kg`, `ml`, `L` (com conversao interna para base).
+
+## Como Executar (Parte_3)
+
+No terminal, a partir da raiz do projeto:
+
 ```bash
-cd Parte3_Compilador_Completo
-python chiefgo.py receita.go
+python Parte_3/chiefgo.py Parte_3/receita.go
+```
+
+Saida esperada para o exemplo:
+
+```text
+🥣 ChiefGo - Misturado! ganache = 300g
+🍽️ ChiefGo - Prato pronto! ganache = 300g
+```
+
+## Observacoes
+
+- Linhas vazias e comentarios iniciados com `#` sao ignorados pelo analisador lexico.
+- O interpretador informa erros lexicos, sintaticos e semanticos (ex.: uso de ingrediente nao declarado).
+- Ha um aviso semantico quando ocorre mistura entre unidades diferentes.
