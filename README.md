@@ -2,7 +2,7 @@
 
 Repositorio desenvolvido para a disciplina de Algoritmos e Estruturas de Dados (AED). O **ChiefGo** e uma mini linguagem tematica inspirada em gastronomia, com analisador lexico, base sintatica e interpretador funcional.
 
-## Organizacao do Projeto
+## Organizacao do Projeto 🗂️
 
 - **`Parte_1/`**
   - `documentacao.md`: especificacao inicial da linguagem ChiefGo.
@@ -14,7 +14,7 @@ Repositorio desenvolvido para a disciplina de Algoritmos e Estruturas de Dados (
   - `chiefgo.py`: interpretador completo (analise lexica + sintatica + semantica basica).
   - `receita.go`: exemplo de programa ChiefGo para execucao.
 
-## Sintaxe Basica da Linguagem
+## Sintaxe Basica da Linguagem ⚙️
 
 Comandos principais:
 
@@ -27,7 +27,7 @@ Unidades aceitas: `g`, `kg`, `ml`, `L` (com conversao interna para base). `kg` e
 
 > **Regra de identificadores:** IDs devem comecar com uma letra (`a-z`, `A-Z`) e podem conter letras, digitos e `_`.
 
-## Como Executar (Parte_3)
+## Como Executar (Parte_3) 
 
 No terminal, a partir da raiz do projeto:
 
@@ -42,7 +42,7 @@ Saida esperada para o exemplo:
 🍽️ ChiefGo - Prato pronto! ganache = 300g
 ```
 
-## Observacoes
+## Observacoes 👀
 
 - Linhas vazias e comentarios iniciados com `#` sao ignorados pelo analisador lexico.
 - O interpretador informa erros lexicos, sintaticos e semanticos (ex.: uso de ingrediente nao declarado).
