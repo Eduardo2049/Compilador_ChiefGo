@@ -12,7 +12,7 @@ Repositorio desenvolvido para a disciplina de Algoritmos e Estruturas de Dados (
   - `exemplos_codigo/`: exemplos de entrada para casos de sucesso e erro.
 - **`Parte_3/`**
   - `chiefgo.py`: interpretador completo (analise lexica + sintatica + semantica basica).
-  - `receita.go`: exemplo de programa ChiefGo para execucao.
+  - `receita.chief`: exemplo de programa ChiefGo para execucao.
 
 ## Sintaxe Basica da Linguagem ⚙️
 
@@ -32,7 +32,7 @@ Unidades aceitas: `g`, `kg`, `ml`, `L` (com conversao interna para base). `kg` e
 No terminal, a partir da raiz do projeto:
 
 ```bash
-python Parte_3/chiefgo.py Parte_3/receita.go
+python Parte_3/chiefgo.py Parte_3/receita.chief
 ```
 
 Saida esperada para o exemplo:

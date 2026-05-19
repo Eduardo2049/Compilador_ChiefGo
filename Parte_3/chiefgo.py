@@ -144,4 +144,4 @@ if __name__ == "__main__":
         except FileNotFoundError:
             print(f"Erro: Arquivo '{sys.argv[1]}' não encontrado.")
     else:
-        print("Uso: python chiefgo.py <arquivo>.go")
+        print("Uso: python chiefgo.py <arquivo>.chief")
