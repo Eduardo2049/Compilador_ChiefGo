@@ -127,7 +127,6 @@ class InterpretadorChiefGo:
                     # DEFINE A UNIDADE DO RESULTADO DA MISTURA
                     unidade_final = uA if uA != "u" else uB
                     
-                    # LINHA CORRIGIDA: Salva a soma das quantidades na memória do interpretador
                     self.ingredientes[dest_tok.value] = (valA + valB, unidade_final)
                     
                     print(f"🥣 ChiefGo - Misturado! {dest_tok.value} = {self.formatar_saida(dest_tok.value)}")
