@@ -124,8 +124,12 @@ class InterpretadorChiefGo:
                     if uA != uB and uA != "u" and uB != "u":
                         print(f"⚠️ [ChiefGo Aviso Semântico] Linha {srcB_tok.line}: Unidades diferentes ({uA} + {uB}).")
 
+                    # DEFINE A UNIDADE DO RESULTADO DA MISTURA
                     unidade_final = uA if uA != "u" else uB
+                    
+                    # LINHA CORRIGIDA: Salva a soma das quantidades na memória do interpretador
                     self.ingredientes[dest_tok.value] = (valA + valB, unidade_final)
+                    
                     print(f"🥣 ChiefGo - Misturado! {dest_tok.value} = {self.formatar_saida(dest_tok.value)}")
                     self.consumir("NOVA_LINHA")
                 else:
